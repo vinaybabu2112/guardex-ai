@@ -97,3 +97,5 @@ If you discover a security vulnerability, **do NOT open a public issue**. Please
 ## License
 
 By contributing to GuardEx, you agree that your contributions will be licensed under the [Apache License 2.0](LICENSE).
+
+We appreciate your help and look forward to your contributions!
